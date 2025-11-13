@@ -24,7 +24,7 @@ void setup(void)
 
 
     Wire.begin();
-    // Wire1.begin();
+    Wire1.begin();
     // Wire2.begin(); dont need allat
     ina260.begin();
     mpu.pwr_setup();

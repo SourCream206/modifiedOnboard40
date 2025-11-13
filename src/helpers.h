@@ -17,7 +17,7 @@
 #define RFD_SERIAL    Serial2
 #define GPS_SERIAL    Serial7
 // #define BARO_WIRE     Wire2
-#define BARO_WIRE     Wire     // Teensy 4.0 only has Wire & Wire1   turns on pin 19 slc and 18 sda
+#define BARO_WIRE     Wire1   // Teensy 4.0 only has Wire & Wire1   turns on pin 19 slc and 18 sda
 // #define BUZZER        PIN_A12
 #define BUZZER        PIN_A6       // New buzzer pin for Teensy 4.0  
 // #define BUZZER_ENABLE PIN_A13
