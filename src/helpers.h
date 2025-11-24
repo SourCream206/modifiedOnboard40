@@ -191,11 +191,11 @@ void setParts(void)
 // init SD card
     if(!partsStates.sdcard)
     {
-        if(!SD.begin(BUILTIN_SDCARD))
+        if (!SD.begin(SD_CS_PIN))   // SD_CS_PIN = 10
         {
             partsStates.sdcard = false;
             Serial.println("SD Card init error");
-           // buzzFor(500, 50);
+            buzzFor(500, 50);
            // buzzFor(50, 50);
            // buzzFor(50, 50);
            // buzzFor(50, 250);
